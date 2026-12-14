@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "dev:server": "node --watch server/index.js",
+    "dev:server": "node --watch server/index.js --env-file=.env",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "node server/index.js",
+    "start": "node server/index.js --env-file=.env",
     "lint": "eslint ."
   },
   "dependencies": {
